@@ -8,8 +8,8 @@ interface AuthCtx {
   logout: () => void;
 }
 
-const Ctx = createContext<AuthCtx>({ user: null, company: null, refresh: () => {}, logout: () => {} });
-
+const  Ctx = createContext<AuthCtx>({ user: null, company: null, refresh: () => {}, logout: () => {} });
+ 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [company, setCompany] = useState<Company | null>(null);
